@@ -1,0 +1,38 @@
+{
+  "name": "biome-config-expo",
+  "version": "0.1.1",
+  "description": "Base Biome config for Expo projects. Supports JSX, TypeScript, React Native globals, and platform-specific file extensions.",
+  "license": "MIT",
+  "author": "Ahmad Sandid",
+  "homepage": "https://github.com/ahmadaccino/biome-config-expo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmadaccino/biome-config-expo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ahmadaccino/biome-config-expo/issues"
+  },
+  "keywords": [
+    "biome",
+    "biome-config",
+    "expo",
+    "react-native",
+    "react",
+    "linter",
+    "formatter"
+  ],
+  "files": [
+    "biome.json"
+  ],
+  "main": "biome.json",
+  "exports": {
+    ".": "./biome.json",
+    "./biome.json": "./biome.json"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "latest"
+  }
+}
